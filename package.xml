@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>arena_detectors_rtdetr</name>
+  <version>0.0.0</version>
+  <description>RT-DETR (Zhao et al. 2024) camera person detector as a ROS 2 node.</description>
+  <maintainer email="dev@voshch.dev">voshch</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_venv</buildtool_depend>
+  <buildtool_depend>ament_cmake_venv_uv</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>sensor_msgs_py</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend>arena_rclpy_mixins</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
