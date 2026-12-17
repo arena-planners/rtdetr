@@ -1,0 +1,19 @@
+[project]
+name = "arena_detectors_rtdetr"
+version = "0.0.0"
+description = "RT-DETR (Zhao et al. 2024) camera person detector as a ROS 2 node."
+requires-python = "==3.12.*"
+license = "Apache-2.0"
+dependencies = [
+    "torch>=2.14,<2.15",
+    "transformers>=4.50,<6",
+    "pillow",
+    "numpy",
+]
+
+[tool.uv]
+package = false
+
+[tool.setuptools]
+packages = []
+py-modules = []
