@@ -7,7 +7,7 @@ import numpy as np
 import rclpy
 import torch
 from arena_rclpy_mixins.params import Param, ParamGroup
-from arena_rclpy_mixins.spin import spin_node
+from arena_rclpy_mixins.spin import exit_now, spin_node
 from box_point import box_to_point
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
@@ -106,12 +106,8 @@ class RtDetrNode(Node):
 
 def main() -> None:
     rclpy.init()
-    node = RtDetrNode()
-    try:
-        spin_node(node)
-    finally:
-        node.destroy_node()
-        rclpy.try_shutdown()
+    spin_node(RtDetrNode())
+    exit_now()
 
 
 if __name__ == "__main__":
