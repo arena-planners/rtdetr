@@ -4,7 +4,7 @@
 
 For each person box, `box_point.py` takes the cloud points of the box's torso (middle 40% of the width, 20-60% of the height), keeps the nearer half so the wall behind the person is dropped, and moves their median 0.15 m further from the camera, from the person's front to their centre.
 
-The model runs on 10 frames per second (the rate the tracker expects); the weights are downloaded once into the Hugging Face cache (`HF_HOME`, `/opt/arena_ws/data/hf` in the Arena container) at a pinned revision.
+The model runs on 10 frames per second by default. The weights are downloaded once into the Hugging Face cache (`HF_HOME`, `/opt/arena_ws/data/hf` in the Arena container) at a pinned revision.
 
 ## Run
 

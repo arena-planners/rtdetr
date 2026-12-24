@@ -25,7 +25,7 @@ class DetectorParams(ParamGroup):
     INPUT_TOPIC = Param[str]("input_topic", "camera/image", "Camera image (rgb8 or bgr8) to detect people in.")
     POINTS_TOPIC = Param[str]("points_topic", "camera/points", "Organized point cloud of the same camera.")
     CONF_THRESHOLD = Param[float]("conf_threshold", 0.5, "Detections below this confidence are dropped.")
-    RATE = Param[float]("rate", 10.0, "Frames per second to detect in; the perception node's tracker expects 10.")
+    RATE = Param[float]("rate", 10.0, "Frames per second to detect in.")
 
 
 def image_to_array(msg: Image) -> np.ndarray:
