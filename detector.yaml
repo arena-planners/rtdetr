@@ -1,0 +1,6 @@
+# Read by Arena for robot.mobile.detector:=rtdetr (see arena_planners/README.md, "Adding a detector").
+sensor: image              # the robot sensor whose topic is passed as the input_topic parameter
+same_sensor:               # other outputs of that camera, passed as these parameters
+  points_topic: pointcloud
+script: detector_node.py   # run with this package's venv python
+license: Apache-2.0
